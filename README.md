@@ -1,4 +1,15 @@
-# Hey, I'm Debasis 👋
+
+<p align="center">
+  <img
+    src="github-banner.png"
+    width="100%"
+    alt="Debasis Behera - Developer"
+  />
+</p>
+
+
+
+# Hey, I'm Debasis Behera 👋
 
 ### Computer Science Student | Aspiring Software Engineer
 
