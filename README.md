@@ -55,8 +55,8 @@ I'm interested in software development, problem-solving, and building digital pr
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=justdebasis&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=justdebasis&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=justdebasis&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=justdebasis&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 <p align="center">
@@ -64,5 +64,6 @@ I'm interested in software development, problem-solving, and building digital pr
 </p>
 
 ---
+
 
 *Explore. Build. Learn. Repeat.*
