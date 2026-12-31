@@ -1,7 +1,7 @@
 
 <p align="center">
   <img
-    src="github-banner.png"
+    src="banner.png"
     width="100%"
     alt="Debasis Behera - Developer"
   />
